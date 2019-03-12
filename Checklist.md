@@ -12,7 +12,7 @@ Entities
 - [ ] API Keys
 
 Functionality 
-
+- [ ] Add SecretStore Management
 - [ ] Add Identity Provider
 - [ ] Add API Key Management
 - [ ] Add Postgres Persistence Layer
